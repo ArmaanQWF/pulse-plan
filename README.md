@@ -86,12 +86,6 @@ This loads 3 months of actuals to demonstrate the Budget vs Actual and variance 
 
 ---
 
-## Screenshots
-
-*(See `images/screenshot_guide.md` for what to capture)*
-
----
-
 ## Key Calculations / Logic
 
 **Revenue** is derived entirely from business drivers:
